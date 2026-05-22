@@ -1,0 +1,15 @@
+# シミュレーション/合成/配置配線の生成物 (scripts/run_stage*.sh で再生成される)
+/build/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# 波形の中間生成物 (PNG は waveforms/out/ に意図的に追跡)
+*.svg
+*.vcd
+*.vvp
+
+# エディタ / OS
+.DS_Store
+*.swp
